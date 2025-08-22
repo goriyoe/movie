@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie App Top Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="menu-icon">☰</div>
+            <div class="profile-info">
+                <span class="notification-badge">1</span>
+                <div class="profile-icon">👤</div>
+            </div>
+        </div>
+        <div class="search-bar">
+            <input type="text" placeholder="Search Movies & Shows">
+            <span class="search-icon">🔍</span>
+        </div>
+        
+        <div class="carousel-wrapper">
+            <button id="slide-left" class="slide-button">‹</button>
+            <div class="carousel-container">
+                <div class="carousel-item" data-index="0">
+                    <img src="https://via.placeholder.com/200x300/404a69/ffffff?text=Movie+1" alt="Movie Poster 1">
+                    <h4>Galactic Odyssey</h4>
+                </div>
+                <div class="carousel-item active" data-index="1">
+                    <img src="https://via.placeholder.com/200x300/ff007f/ffffff?text=Movie+2" alt="Movie Poster 2">
+                    <h4>Whispers in the Library</h4>
+                    <div class="rating">⭐️⭐️⭐️⭐️☆ 4.7</div>
+                    <button class="watch-btn">WATCH NOW</button>
+                </div>
+                <div class="carousel-item" data-index="2">
+                    <img src="https://via.placeholder.com/200x300/404a69/ffffff?text=Movie+3" alt="Movie Poster 3">
+                    <h4>Midnight Melody</h4>
+                </div>
+                <div class="carousel-item" data-index="3">
+                    <img src="https://via.placeholder.com/200x300/404a69/ffffff?text=Movie+4" alt="Movie Poster 4">
+                    <h4>The City of Stars</h4>
+                </div>
+                <div class="carousel-item" data-index="4">
+                    <img src="https://via.placeholder.com/200x300/404a69/ffffff?text=Movie+5" alt="Movie Poster 5">
+                    <h4>Forest of Whispers</h4>
+                </div>
+            </div>
+            <button id="slide-right" class="slide-button">›</button>
+        </div>
+        
+        <div class="categories">
+            <div class="category-item">
+                <div class="icon">🎬</div>
+                <span>Action</span>
+            </div>
+            <div class="category-item">
+                <div class="icon">😂</div>
+                <span>Comedy</span>
+            </div>
+            <div class="category-item">
+                <div class="icon">🎭</div>
+                <span>Drama</span>
+            </div>
+            <div class="category-item">
+                <div class="icon">🚀</div>
+                <span>Sci-Fi</span>
+            </div>
+            <div class="category-item">
+                <div class="icon">👻</div>
+                <span>Horror</span>
+            </div>
+            <div class="category-item">
+                <div class="icon">👨‍👩‍👧‍👦</div>
+                <span>Family</span>
+            </div>
+        </div>
+
+        <div class="navigation-bar">
+            <div class="nav-item active">
+                <div class="icon">🏠</div>
+                <div class="label">Home</div>
+            </div>
+            <div class="nav-item">
+                <div class="icon">📂</div>
+                <div class="label">Browse</div>
+            </div>
+            <div class="nav-item">
+                <div class="icon">⭐</div>
+                <div class="label">Watchlist</div>
+            </div>
+            <div class="nav-item">
+                <div class="icon">👤</div>
+                <div class="label">Profile</div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
